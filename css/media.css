@@ -1,0 +1,226 @@
+
+@media screen and (max-width: 1440px) {
+    .cards {
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .banner {
+        width: 100%;
+    }
+    
+       .card1_top img {
+        width: 600px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card1_bottom {
+        width: 600px;
+        margin: 0 auto;
+    }
+
+    .card2_top img {
+        width: 600px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card2_bottom {
+        width: 600px;
+        margin: 0 auto;
+    }
+
+        .card3_top img {
+        width: 600px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card3_bottom {
+        width: 600px;
+        margin: 0 auto;
+    }
+
+        .card4_top img {
+        width: 600px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card4_bottom {
+        width: 600px;
+        margin: 0 auto;
+    }
+
+}
+
+@media screen and (max-width: 1200px) {
+    .container_banner2_wrap {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .banner2_right_title {
+        padding-bottom: 10px;
+    }
+        .banner2_right_text {
+          text-align: center;
+          padding: 0 15px 15px 15px;
+        }
+
+        .banner2_right_title {
+            text-align: center;
+        }
+
+        .header__nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+        .footer__nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .header__nav-list {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer__nav-list {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 631px) {
+        .card1_top img {
+        width: 350px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card1_bottom {
+        width: 350px;
+        margin: 0 auto;
+    }
+
+    .card2_top img {
+        width: 350px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card2_bottom {
+        width: 350px;
+        margin: 0 auto;
+    }
+
+        .card3_top img {
+        width: 350px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card3_bottom {
+        width: 350px;
+        margin: 0 auto;
+    }
+
+        .card4_top img {
+        width: 350px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card4_bottom {
+        width: 350px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .banner2_left img {
+        width: 100%;
+        height: auto;
+        max-width: 400px; 
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+
+@media screen and (max-width: 425px) {
+        .banner2_right_text {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+    color: #686868;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .card1_top img {
+        width: 300px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card1_bottom {
+        width: 300px;
+        margin: 0 auto;
+    }
+
+    .card2_top img {
+        width: 300px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card2_bottom {
+        width: 300px;
+        margin: 0 auto;
+    }
+
+        .card3_top img {
+        width: 300px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card3_bottom {
+        width: 300px;
+        margin: 0 auto;
+    }
+
+        .card4_top img {
+        width: 300px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card4_bottom {
+        width: 300px;
+        margin: 0 auto;
+    }
+
+}
+
